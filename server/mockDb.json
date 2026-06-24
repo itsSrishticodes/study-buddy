@@ -1,0 +1,228 @@
+{
+  "users": [
+    {
+      "uid": "mock-student-id",
+      "email": "student@studybuddy.com",
+      "name": "Alex StudyBuddy",
+      "password": "password123",
+      "role": "student",
+      "stats": {
+        "documentsStudied": 3,
+        "quizzesTaken": 2,
+        "avgQuizScore": 1700,
+        "studyStreak": 5,
+        "timeSpentMinutes": 120
+      },
+      "createdAt": "2026-06-20T10:00:00Z"
+    },
+    {
+      "uid": "mock-admin-id",
+      "email": "admin@studybuddy.com",
+      "name": "Jane Admin",
+      "password": "admin123",
+      "role": "admin",
+      "stats": {
+        "documentsStudied": 0,
+        "quizzesTaken": 0,
+        "avgQuizScore": 0,
+        "studyStreak": 0,
+        "timeSpentMinutes": 0
+      },
+      "createdAt": "2026-06-20T10:00:00Z"
+    },
+    {
+      "uid": "user-1782303651039",
+      "email": "sirisiri212121@gmail.com",
+      "name": "siri",
+      "password": "sirisiri2121",
+      "role": "student",
+      "stats": {
+        "documentsStudied": 0,
+        "quizzesTaken": 0,
+        "avgQuizScore": 0,
+        "studyStreak": 1,
+        "timeSpentMinutes": 0
+      },
+      "createdAt": "2026-06-24T12:20:51.039Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "mock-doc-1",
+      "name": "Quantum Mechanics Intro.txt",
+      "size": 1024,
+      "type": "txt",
+      "ownerId": "mock-student-id",
+      "uploadDate": "2026-06-24T10:00:00Z",
+      "content": "Quantum mechanics is a fundamental theory in physics that provides a description of the physical properties of nature at the scale of atoms and subatomic particles. It is the foundation of all quantum physics including quantum chemistry, quantum field theory, quantum technology, and quantum information science. Classical physics, the collection of theories that existed before the advent of quantum mechanics, describes many aspects of nature at an ordinary macroscopic scale, but is not sufficient for describing them at very small subatomic scales. Most theories in classical physics can be derived from quantum mechanics as an approximation valid at large macroscopic scale. Quantum mechanics differs from classical physics in that energy, momentum, angular momentum, and other quantities of a bound system are restricted to discrete values (quantization); objects have characteristics of both particles and waves (wave-particle duality); and there are limits to how accurately the value of a physical quantity can be predicted prior to its measurement, given a complete set of initial conditions (the uncertainty principle).",
+      "summary": "An introduction to quantum mechanics and its role as the foundation of quantum physics, highlighting how it differs from classical physics.",
+      "detailedSummary": "Quantum mechanics is a core physical theory describing nature at atomic and subatomic levels, serving as the basis for quantum field theory, chemistry, and technology. Unlike classical physics which describes macroscopic phenomena, quantum mechanics relies on discrete values (quantization), wave-particle duality, and the uncertainty principle. It generalizes classical physics at larger macroscopic scales.",
+      "keyConcepts": [
+        {
+          "concept": "Quantization",
+          "definition": "The restriction of physical quantities like energy and momentum to discrete values in a bound system."
+        },
+        {
+          "concept": "Wave-Particle Duality",
+          "definition": "The phenomenon where objects display both wave-like and particle-like properties."
+        },
+        {
+          "concept": "Uncertainty Principle",
+          "definition": "The mathematical limit to how accurately certain pairs of physical properties (like position and momentum) can be known simultaneously."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What scale does quantum mechanics describe?",
+          "options": [
+            "Macroscopic scale only",
+            "Atoms and subatomic particles",
+            "Cosmological bodies",
+            "None of the above"
+          ],
+          "answer": 1,
+          "type": "mcq"
+        },
+        {
+          "question": "Quantum mechanics states that energy is restricted to discrete values.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "type": "tf"
+        },
+        {
+          "question": "The concept that objects have characteristics of both particles and waves is known as wave-particle _______.",
+          "options": [],
+          "answer": "duality",
+          "type": "fitb"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-1",
+          "front": "What is Quantum Mechanics?",
+          "back": "A fundamental theory in physics that describes nature at the scale of atoms and subatomic particles."
+        },
+        {
+          "id": "fc-2",
+          "front": "Name three differences between quantum and classical physics.",
+          "back": "Quantization of energy, wave-particle duality, and the uncertainty principle."
+        }
+      ]
+    },
+    {
+      "id": "mock-doc-2",
+      "name": "Photosynthesis Basics.txt",
+      "size": 850,
+      "type": "txt",
+      "ownerId": "mock-student-id",
+      "uploadDate": "2026-06-24T11:00:00Z",
+      "content": "Photosynthesis is the process used by plants, algae and certain bacteria to harness energy from sunlight and turn it into chemical energy. This chemical energy is stored in carbohydrate molecules, such as sugars, which are synthesized from carbon dioxide and water. Oxygen is released as a waste product in most cases. Photosynthesis is largely responsible for producing and maintaining the oxygen content of the Earth's atmosphere, and supplies most of the energy necessary for life on Earth. The process begins when energy from light is absorbed by proteins called reaction centers that contain green chlorophyll pigments. In plants, these proteins are held inside organelles called chloroplasts, which are most abundant in leaf cells.",
+      "summary": "Photosynthesis converts solar energy to chemical energy in plants, algae, and bacteria, releasing oxygen and supporting life on Earth.",
+      "detailedSummary": "Photosynthesis is the biological process converting sunlight, carbon dioxide, and water into chemical energy stored as sugars (carbohydrates). It produces oxygen as a waste product, which maintains Earth's atmosphere. It begins with chlorophyll pigment proteins absorbing light inside chloroplast organelles within leaf cells.",
+      "keyConcepts": [
+        {
+          "concept": "Chlorophyll",
+          "definition": "Green pigments in reaction centers of plants that absorb light energy."
+        },
+        {
+          "concept": "Chloroplasts",
+          "definition": "Organelles in plant cells where photosynthesis takes place."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What is the primary waste product of photosynthesis?",
+          "options": [
+            "Carbon Dioxide",
+            "Nitrogen",
+            "Oxygen",
+            "Water"
+          ],
+          "answer": 2,
+          "type": "mcq"
+        },
+        {
+          "question": "Chloroplasts are most abundant in plant stem cells.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "type": "tf"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "fc-3",
+          "front": "What organelle houses chlorophyll in plants?",
+          "back": "The chloroplast."
+        },
+        {
+          "id": "fc-4",
+          "front": "What chemical fuels are produced during photosynthesis?",
+          "back": "Carbohydrates, such as sugars."
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q-1",
+      "userId": "mock-student-id",
+      "docId": "mock-doc-1",
+      "docName": "Quantum Mechanics Intro.txt",
+      "score": 100,
+      "totalQuestions": 3,
+      "timestamp": "2026-06-24T10:30:00Z"
+    },
+    {
+      "id": "quiz-rec-1782306587951",
+      "userId": "mock-student-id",
+      "docId": "mock-doc-1",
+      "docName": "Quantum Mechanics Intro.txt",
+      "score": 2,
+      "totalQuestions": 3,
+      "timestamp": "2026-06-24T13:09:47.951Z"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-1",
+      "userId": "mock-student-id",
+      "subject": "Physics & Biology Review",
+      "examDate": "2026-07-10",
+      "dailyHours": 2,
+      "timetable": [
+        {
+          "day": "Monday",
+          "task": "Study Quantum Mechanics Intro.txt (Core concepts & definitions)",
+          "hours": 2
+        },
+        {
+          "day": "Tuesday",
+          "task": "Solve Quantum Mechanics Intro.txt Quiz & review flashcards",
+          "hours": 1
+        },
+        {
+          "day": "Wednesday",
+          "task": "Study Photosynthesis Basics.txt (Chlorophyll and chloroplast roles)",
+          "hours": 2
+        },
+        {
+          "day": "Thursday",
+          "task": "Attempt Photosynthesis Quiz & outline key differences",
+          "hours": 1.5
+        },
+        {
+          "day": "Friday",
+          "task": "Comprehensive review of both subjects and exam practice",
+          "hours": 2
+        }
+      ],
+      "createdAt": "2026-06-24T12:00:00Z"
+    }
+  ]
+}
